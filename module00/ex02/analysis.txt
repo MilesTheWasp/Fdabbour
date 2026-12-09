@@ -1,0 +1,47 @@
+1. NOTICE PERIOD IN THE LEASE
+Three (3) months (Article 6.1 of the lease). Notice must be given by recorded
+delivery with acknowledgement of receipt, by bailiff's notice, or by hand
+delivery against a signed receipt.
+
+2. REDUCED NOTICE PERIOD
+- Possible: yes
+- Reason(s):
+  a) Light City is a high-demand rental area (listed in the appendix).
+  b) The tenant is relocated by their employer (Lumio is moving its
+     headquarters to Magrathea).
+- Article(s) of the Housing Code:
+  Article L-213: "The notice period is reduced to one month in the
+  following cases: 1° the home is located in a high-demand rental area [...]
+  2° the tenant [...] is relocated by their employer [...]".
+  Article L-210 makes this mandatory, so Article 6.1 of the lease
+  (three months) cannot override it.
+  Condition: the letter must state the reason and include proof (for
+  example, a letter from Lumio confirming the relocation). Otherwise
+  the three-month period applies.
+
+3. EARLIEST DEPARTURE
+- Letter sent: today (December 8, 7419)
+- Estimated receipt by the landlord: in about 3 days (assumption: the
+  documents give no delivery time for Light City to Vogsphere)
+- Earliest possible departure: in about 34 days (3 days of delivery
+  + 1 month of notice), counted from the day the landlord receives
+  the letter
+- Compatible with the move in 5 weeks: yes (tight)
+- Explanation:
+  The notice period starts on the day the landlord RECEIVES the letter
+  (Article L-214), not on the day it is sent. With a one-month notice
+  (Article L-213), the end date is one month after receipt. If the
+  letter arrives within about 4 days, the notice ends on or before
+  the 5-week mark (35 days) and no extra rent is owed after the move.
+  If delivery takes longer, the notice would end after the move and
+  rent would be owed for those extra days (Article L-215). The safest
+  option is to send it today by recorded delivery with acknowledgement
+  of receipt, and to keep the receipt.
+
+4. FORBIDDEN CLAUSES
+| Lease clause (article) | What it says | Housing Code article that forbids it |
+|------------------------|--------------|--------------------------------------|
+| Art. 4.1 | Rent payable exclusively by direct debit | L-220 a) |
+| Art. 4.2 | Penalty of 10% of the rent per week of late payment | L-220 b) |
+| Art. 7.3 | Home insured exclusively with Vogon Insurance (the landlord's partner) | L-220 d) |
+| Art. 7.5 | Keeping any pet whatsoever is forbidden | L-220 c) (only species classified as dangerous can be banned) |

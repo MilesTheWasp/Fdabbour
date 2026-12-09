@@ -1,0 +1,148 @@
+Task 1:
+before improving prompts, the AI here didn't know what the email should serve, gave me a general dinner idea without determining how much people the quantity serves, and explained pension in a general way that most of adults could understand, and didn't determine what kind of pension it is. which all those basic requests lead to what known as (dissapointing results).
+
+Message 1
+- Tool used: Claude
+- Original prompt: write me an email for my boss
+- Result: the answer came confusing and didn't have any goal to serve.
+Subject: [Subject]
+
+Hi [Boss's name],
+
+I hope you're doing well. I'm writing to [reason for the email]. [Key details or request.]
+
+Could we [next step or meeting] by [date]? Please let me know if you need any more information from me.
+
+Thank you,
+[Your name]
+
+- Improved prompt: write me an email for my boss informing him that I am moving in 5 weeks
+- Result: Subject: My move to Magrathea in 5 weeks
+
+Hi Marek,
+
+I wanted to let you know that I have decided to follow Lumio to Magrathea, and I will be moving in 5 weeks.
+
+I am fully committed to the company's move and to the AUBE launch for Bazar Betelgeuse, which is planned in 6 weeks. Since the two dates are close, I would like to plan the next few weeks with you so the move does not affect the launch.
+
+Could we find 30 minutes this week to talk about:
+- The dates I will be unavailable during the move
+- Which AUBE tasks I should hand over or prepare in advance, and to whom
+- How we keep the team (Sofia, Thomas, Aiko and Léo) aligned during that period
+
+Thank you for your support, and I am looking forward to continuing the work with you on Magrathea.
+
+Best regards,
+Faris
+Project Manager, Lumio
+- What made the difference: giving AI the contixt of my life, and a goal I wanted to achieve with this email. everything became clear, and the results came up accurate.
+
+
+
+MESSAGE 2
+- Tool used: Claude
+- Original prompt:dinner idea
+- Result: Lemon garlic chicken with roasted vegetables
+
+Season chicken breasts with lemon, garlic, salt, and pepper. Roast them at 200°C for about 25 minutes with potatoes, carrots, and zucchini, and serve with a simple salad.
+
+- Improved prompt: based on the info you know about me , give me a dinner idea for my family, with a budget of 25$, a list of ingredients and how to make the dinner.
+and give me the result in a code block
+- Result: FAMILY DINNER FOR 4: ONE-PAN CHICKEN AND VEGETABLES WITH RICE
+Budget: $25 | Prep: 15 min | Cooking: 40 min
+
+INGREDIENTS (estimated cost)
+  Chicken thighs, bone-in, 8 pieces (about 1 kg)     $8.00
+  Rice, 1 cup (long grain)                           $1.00
+  Potatoes, 4 medium                                 $2.00
+  Carrots, 3                                         $1.00
+  Zucchini, 2                                        $2.50
+  Onion, 1 large                                     $0.75
+  Garlic, 1 head                                     $0.75
+  Lemon, 1                                           $0.75
+  Cucumbers, 2 (for the side salad)                  $1.50
+  Tomatoes, 3                                        $2.00
+  Plain yogurt, 1 small tub                          $1.50
+  Olive oil, salt, pepper, paprika, dried oregano    (pantry)
+  Apples, 4 (for dessert)                            $2.50
+  Cinnamon, honey                                    (pantry)
+
+  ESTIMATED TOTAL: about $24.25
+
+HOW TO MAKE IT
+
+  1. PREPARE (15 min)
+     - Heat the oven to 200°C (400°F).
+     - Cut the potatoes and carrots into chunks, the zucchini into
+       thick slices, and the onion into wedges.
+     - Crush 4 garlic cloves.
+
+  2. SEASON THE CHICKEN
+     - In a bowl, mix 3 tbsp olive oil, the garlic, the juice of
+       the lemon, 1 tsp paprika, 1 tsp oregano, salt and pepper.
+     - Coat the chicken thighs in the mixture.
+
+  3. ROAST (40 min)
+     - Spread the potatoes, carrots and onion in a large baking tray.
+     - Place the chicken on top, skin side up.
+     - Roast for 20 minutes, then add the zucchini.
+     - Roast 20 more minutes, until the chicken is golden and
+       cooked through (no pink inside, juices run clear).
+
+  4. COOK THE RICE (while the tray is in the oven)
+     - Rinse 1 cup of rice. Boil it with 2 cups of water and a
+       pinch of salt, covered on low heat, for about 15 minutes.
+
+  5. MAKE THE SIDE SALAD (5 min)
+     - Dice the cucumbers and tomatoes.
+     - Mix with 1 tbsp olive oil, salt, and a spoon of yogurt.
+     - Let the kids help with this step.
+
+  6. DESSERT: BAKED APPLES (put them in the oven for the last
+     20 minutes)
+     - Core the apples and place them in a small dish.
+     - Drizzle with honey and sprinkle with.
+- What made the difference: I gave the AI a constraint (budget), and a format (shoping list).
+
+MESSAGE 3
+- Tool used: Claude
+- Original prompt: explain pensions
+- Result:Pensions, in short
+
+A pension is a regular income paid to people after they retire from work. There are usually three types:
+
+State pensions: paid by the government, funded by taxes and contributions from current workers.
+Workplace pensions: set up by an employer, with money paid in by both employer and employee.
+Personal pensions: private savings plans that individuals set up and fund themselves.
+
+How much you receive depends on how long you worked, how much you contributed, and the rules of your country.
+- Improved prompt: explain pensions in a way that a 4 years old could understand and give me the results in a code block
+- Result:WHAT IS A PENSION? (for a 4-year-old)
+
+Imagine you have a big jar of cookies.
+
+Every day, when you are a grown-up and go to work,
+you put one cookie in the jar.
+You do not eat it. You save it.
+
+You do this for a long, long time.
+The jar gets fuller and fuller.
+
+One day, you are old and tired, and you stop going to work.
+You can rest, play with your grandchildren, and read stories.
+
+But you still need food and a warm house!
+So now you take cookies out of the jar, a few every day.
+That is your pension.
+
+It is money you saved when you were big and strong,
+so you can be happy and safe when you are old.
+
+And sometimes, other people put cookies in the jar for you too,
+like your boss, or the country.
+
+THE END
+- What made the difference: I gave AI a constraints (explain for a 4 years old)
+
+Brief: when the Ai got the full context and situations, in addition to specifying and detailing the goals. and also asking for formats. it gave a results that's highly accurate and serving the purpose of each goal.
+
