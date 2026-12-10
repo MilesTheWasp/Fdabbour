@@ -1,0 +1,54 @@
+1. SPENDING BY CATEGORY
+| Category               | 3 months ago | 2 months ago | Last month | Total     |
+|------------------------|--------------|--------------|------------|-----------|
+| Housing (rent, electricity, parking) | 2,205.40 | 2,212.10 | 2,198.60 | 6,616.10 |
+| Food (groceries, market, school canteen) | 570.95 | 847.60 | 688.60 | 2,107.15 |
+| Transport (passes, fuel) | 164.40 | 208.80 | 164.40 | 537.60 |
+| Subscriptions (streaming, music, gym, Prime) | 80.97 | 80.97 | 113.96 | 275.90 |
+| Telecom                | 85.00        | 85.00        | 85.00      | 255.00    |
+| Insurance              | 134.00       | 134.00       | 134.00     | 402.00    |
+| Leisure (restaurants, cinema, outings, holiday club) | 232.00 | 342.90 | 72.00 | 646.90 |
+| Health                 | 23.80        | 0.00         | 15.40      | 39.20     |
+| School supplies        | 0.00         | 0.00         | 87.60      | 87.60     |
+| Moving                 | 0.00         | 0.00         | 54.90      | 54.90     |
+| Total                  | 3,496.52     | 3,911.37     | 3,614.46   | 11,022.35 |
+
+Income: 6,000.00 per month (2,600 Kuiper Stellar Transport + 3,400 Lumio). Average spending: 3,674.12 per month.
+
+2. ANOMALIES
+| Date | Label | Amount (€) | Problem |
+|------|-------|------------|---------|
+| 2 months ago, day 14 | CARD HYPERION SUPERMARKET | -132.40 (twice) | Same shop, same day, same amount, charged twice: probable duplicate (€132.40 to claim back). |
+| Day 12, every month | DD STREAMGALAXY | -12.99 (twice) | Two identical streaming subscriptions are debited every month. |
+| Last month, day 12 | DD STREAMGALAXY | -15.99 | One of the two subscriptions went up by €3.00 (+23%) without any notice. |
+| Last month, day 14 | DD GALACTIC PRIME MONTHLY SUBSCRIPTION | -29.99 | New recurring charge that did not exist the 2 previous months. Did anyone sign up on purpose? |
+| 3 months ago, day 19 | CARD MILLIWAYS RESTAURANT | -186.00 | Single meal costing more than the whole restaurant spending of the following months (€72). |
+| 2 months ago, day 27 | CARD FUEL ORBITAL STATION 7 | -112.80 | Fuel up 65% compared with €68.40 in the other two months. |
+
+3. SAVINGS
+| Saving | Calculation | Gain over a year (€) |
+|--------|-------------|----------------------|
+| Get the duplicate supermarket charge refunded | One-off refund, 1 × 132.40 | 132.40 |
+| Cancel Galactic Prime (if not wanted) | 29.99 × 12 | 359.88 |
+| Cancel the second StreamGalaxy subscription | 12.99 × 12 | 155.88 |
+| Do not take the Light City gym to Magrathea | 45.00 × 12 | 540.00 |
+| Halve eating out | (186 + 72) / 3 months = 86 per month, halved = 43 × 12 | 516.00 |
+| Total | | 1,704.16 |
+| Possible extra: check the two home insurance policies (Vogon Home 42 and Towel Home Contents 38) for overlapping cover, to be confirmed | 38.00 × 12 | 456.00 |
+
+4. MONTHLY BUDGET ON MAGRATHEA
+| Item | Monthly amount (€) | Comment |
+|------|--------------------|---------|
+| Rent | 1,650.00 | New rent including charges (was 2,050). |
+| Electricity | 95.00 | Average of the 3 months; remove if the charges already cover it. |
+| Groceries and market | 620.00 | Average of the 3 months, duplicate charge excluded. |
+| School canteen | 110.00 | Same as last month; the school may change. |
+| Transport (local) | 96.00 | Assumption: same as the 2 Light City passes, which no longer apply. |
+| Fuel | 85.00 | Average of the 3 months. |
+| Insurance | 134.00 | Re-quote for the new address. |
+| Telecom | 85.00 | Same as now; Sub-Etha contract to be checked on the new planet. |
+| Subscriptions | 22.98 | One StreamGalaxy (12.99) + Babel Music (9.99). Prime and the Light City gym removed. |
+| Leisure and eating out | 200.00 | Realistic level, without exceptional bills. |
+| Health | 15.00 | Average of the pharmacy spending. |
+| School supplies and kids' activities | 30.00 | Back-to-school purchase spread over the year. |
+| Total | 3,142.98 | About 531 less per month than today (3,674). |
